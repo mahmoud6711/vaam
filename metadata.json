@@ -1,0 +1,6 @@
+{
+  "name": "Installment Tracker",
+  "description": "سامانه مدیریت اقساط هوشمند با برنامه‌ریزی ماهانه و گزارش‌های مالی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
